@@ -28,3 +28,10 @@ For current service availability and transport enquiries, contact the business d
 
 ## Main website
 https://rebuoo.github.io/Azad-tyres-and-transport-/
+
+## Family business history
+- The family business began in 2004 in Patna, Bihar, under the name Indian Puncture Shop.
+- It later moved to Punjab and continued as Royal Puncture Shop.
+- The business later moved from Punjab to Karnataka and is now known as AZAD TYRES AND TRANSPORT.
+- The current owner is Mohammad Azad.
+- Dedicated history page: https://rebuoo.github.io/Azad-tyres-and-transport-/our-history.html
