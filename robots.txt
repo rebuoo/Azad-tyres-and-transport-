@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rebuoo.github.io/Azad-tyres-and-transport-/sitemap.xml
