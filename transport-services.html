@@ -8,7 +8,37 @@ nav{display:flex;align-items:center;gap:clamp(12px,2vw,25px);font-size:12px;font
 @media(max-width:850px){.header-inner{gap:12px}.brand-main{font-size:20px}nav{gap:12px}.hero{padding:88px 0}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.site-header{position:relative}.header-inner{padding:12px 0 8px;display:flex;flex-direction:column;align-items:flex-start;gap:9px}.brand img{width:45px;height:45px}.brand-main{font-size:20px;letter-spacing:1.6px}.brand-sub{font-size:15px;letter-spacing:2.7px}.brand-lockup small{font-size:6.5px;letter-spacing:.8px}nav{width:100%;justify-content:flex-start;gap:19px;overflow-x:auto;padding-bottom:4px;font-size:11px;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav a{flex:none;padding:7px 0}.hero{padding:68px 0;background-position:58% center}h1{font-size:clamp(43px,12vw,64px);letter-spacing:-2.5px}.hero p{font-size:14px}.section{padding:58px 0}.trust-grid{grid-template-columns:1fr 1fr;row-gap:19px}.cards,.contact-grid,.faq{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr;gap:11px}.gallery-card img{height:150px}.gallery-card div{padding:12px}.gallery-card h3{font-size:14px}.gallery-card p{font-size:11px}.founder-strip{align-items:flex-start;gap:14px}.founder-strip img{width:82px;height:82px}.founder-strip h2{font-size:21px}.map{height:270px}}
 @media(max-width:390px){.brand-main{font-size:18px}.brand-sub{font-size:13px}.gallery{grid-template-columns:1fr}.gallery-card img{height:210px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}</style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="AZAD TYRES AND TRANSPORT home"><img src="1798040331610.png" alt="AZAD TYRES AND TRANSPORT logo"><span class="brand-lockup"><span class="brand-main"><strong>AZAD</strong><b>TYRES</b></span><span class="brand-sub"><i>&amp;</i> TRANSPORT</span><small>TYRE SERVICES · HEAVY TRAILER LOGISTICS</small></span></a><nav aria-label="Main navigation"><a href="tyre-services.html" >Tyre Services</a><a href="transport-services.html" aria-current="page">Transport</a><a href="our-history.html" >Our Family</a><a href="contact.html" >Contact</a></nav></div></header><main><section class="hero"><div class="wrap"><div class="eyebrow">SERVICE 02 · HEAVY TRAILER LOGISTICS</div><h1>Moving the loads<br><em>that need more.</em></h1><p>Heavy trailer transportation enquiries for long materials, industrial machinery and oversized project cargo. Every movement is discussed against load details, route and feasibility.</p><div class="actions"><a class="btn primary" href="contact.html">REQUEST A TRANSPORT QUOTE ↗</a><a class="btn" href="https://maps.app.goo.gl/rpo5NdvUSDkfiBhT7" target="_blank" rel="noopener">BUSINESS LOCATION ↗</a></div></div></section>
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+/* Premium iOS-inspired glass finish */
+:root{--glass-bg:rgba(255,255,255,.66);--glass-line:rgba(255,255,255,.78);--glass-shadow:0 18px 55px rgba(16,29,43,.12)}
+.site-header{background:rgba(247,250,253,.72)!important;backdrop-filter:blur(24px) saturate(175%)!important;-webkit-backdrop-filter:blur(24px) saturate(175%)!important;border-bottom:1px solid rgba(255,255,255,.72)!important}
+.hero .wrap{padding:clamp(24px,4vw,42px);border:1px solid rgba(255,255,255,.25);border-radius:26px;background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.045));backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 24px 70px rgba(0,0,0,.16)}
+.card,.item,.event,.person,.gallery-card,.contact-card,.faq article{border:1px solid rgba(255,255,255,.82)!important;border-radius:18px!important;background:linear-gradient(145deg,rgba(255,255,255,.88),rgba(245,248,252,.68))!important;backdrop-filter:blur(18px) saturate(150%);-webkit-backdrop-filter:blur(18px) saturate(150%);box-shadow:var(--glass-shadow)!important}
+.btn{border-radius:999px!important}
+.glass-assist{position:fixed;right:18px;bottom:18px;z-index:9999;font-family:'DM Sans',Arial,sans-serif;color:#172331}
+.glass-assist-launch{display:flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.72);border-radius:999px;padding:12px 17px;background:rgba(16,29,43,.82);color:#fff;box-shadow:0 12px 35px rgba(0,0,0,.25);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);font-weight:800;cursor:pointer}
+.glass-assist-launch .assist-orb{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(145deg,#f1d49d,#bd8739);color:#142131;font-size:15px}
+.glass-assist-panel{display:none;width:min(365px,calc(100vw - 28px));height:min(540px,72vh);margin-bottom:12px;overflow:hidden;border:1px solid rgba(255,255,255,.82);border-radius:24px;background:rgba(246,249,252,.82);box-shadow:0 25px 80px rgba(0,0,0,.28);backdrop-filter:blur(28px) saturate(180%);-webkit-backdrop-filter:blur(28px) saturate(180%)}
+.glass-assist.is-open .glass-assist-panel{display:flex;flex-direction:column}
+.assist-head{padding:17px 18px;background:linear-gradient(120deg,rgba(16,29,43,.96),rgba(32,55,77,.92));color:#fff;display:flex;align-items:center;justify-content:space-between}
+.assist-head strong{display:block;font:800 16px Manrope,sans-serif}.assist-head small{color:#d6dfeb;font-size:11px}
+.assist-close{border:1px solid #ffffff55;background:#ffffff18;color:#fff;border-radius:50%;width:32px;height:32px;font-size:18px;cursor:pointer}
+.assist-body{padding:15px;overflow:auto;flex:1}
+.assist-welcome{font-size:13px;line-height:1.6;color:#425264;margin:0 0 12px}
+.assist-chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:14px}
+.assist-chip{border:1px solid rgba(16,29,43,.12);border-radius:999px;padding:8px 10px;background:rgba(255,255,255,.72);color:#26384a;font-size:11px;font-weight:700;cursor:pointer}
+.assist-chat{display:flex;flex-direction:column;gap:9px}
+.assist-msg{max-width:92%;padding:11px 13px;border-radius:15px;font-size:12px;line-height:1.6;white-space:pre-wrap}
+.assist-msg.bot{align-self:flex-start;background:rgba(255,255,255,.88);border:1px solid #fff;color:#243548}
+.assist-msg.user{align-self:flex-end;background:#172b40;color:#fff}
+.assist-msg a{color:#986b25;text-decoration:underline;font-weight:800}
+.assist-form{display:flex;gap:8px;padding:12px;border-top:1px solid rgba(16,29,43,.1);background:rgba(255,255,255,.55)}
+.assist-form input{min-width:0;flex:1;border:1px solid rgba(16,29,43,.15);border-radius:999px;padding:11px 13px;background:rgba(255,255,255,.85);font:12px 'DM Sans',sans-serif;outline:none}
+.assist-form button{border:0;border-radius:50%;width:40px;height:40px;background:#c99a4b;color:#172331;font-weight:900;cursor:pointer}
+.assist-note{font-size:10px;color:#74808b;text-align:center;padding:0 12px 10px}
+@media(max-width:680px){.glass-assist{right:12px;bottom:12px}.glass-assist-panel{height:min(500px,68vh)}.hero .wrap{border-radius:20px}}
+@media(prefers-reduced-motion:no-preference){.glass-assist-launch{animation:assistFloat 4s ease-in-out infinite}@keyframes assistFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}}
+</style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="AZAD TYRES AND TRANSPORT home"><img src="1798040331610.png" alt="AZAD TYRES AND TRANSPORT logo"><span class="brand-lockup"><span class="brand-main"><strong>AZAD</strong><b>TYRES</b></span><span class="brand-sub"><i>&amp;</i> TRANSPORT</span><small>TYRE SERVICES · HEAVY TRAILER LOGISTICS</small></span></a><nav aria-label="Main navigation"><a href="tyre-services.html" >Tyre Services</a><a href="transport-services.html" aria-current="page">Transport</a><a href="our-history.html" >Our Family</a><a href="contact.html" >Contact</a></nav></div></header><main><section class="hero"><div class="wrap"><div class="eyebrow">SERVICE 02 · HEAVY TRAILER LOGISTICS</div><h1>Moving the loads<br><em>that need more.</em></h1><p>Heavy trailer transportation enquiries for long materials, industrial machinery and oversized project cargo. Every movement is discussed against load details, route and feasibility.</p><div class="actions"><a class="btn primary" href="contact.html">REQUEST A TRANSPORT QUOTE ↗</a><a class="btn" href="https://maps.app.goo.gl/rpo5NdvUSDkfiBhT7" target="_blank" rel="noopener">BUSINESS LOCATION ↗</a></div></div></section>
 <section class="section"><div class="wrap"><div class="kicker">Cargo categories</div><h2>Transport requirements we can discuss.</h2><p class="intro">Share the cargo description, approximate dimensions and weight, pickup location, destination and preferred movement date. Route and load suitability must be checked before confirmation.</p><div class="cards"><article class="card"><div class="num">01 / LONG MATERIAL</div><h3>Long steel rods &amp; sections</h3><p>Enquiries for long-length steel, rods and industrial construction materials requiring suitable trailer arrangements.</p></article><article class="card"><div class="num">02 / INDUSTRIAL EQUIPMENT</div><h3>Machinery &amp; plant components</h3><p>Movement discussions for large machinery and industrial equipment, depending on dimensions, weight and route constraints.</p></article><article class="card"><div class="num">03 / OVERSIZED CARGO</div><h3>Wind-energy components</h3><p>Enquiries for large wind-turbine components, including blades and other oversized project cargo, subject to feasibility.</p></article><article class="card"><div class="num">04 / SPECIAL LOADS</div><h3>Specialised project cargo</h3><p>Share drawings, photos, dimensions, loading needs and delivery points so the requirement can be assessed.</p></article></div></div></section>
 <section class="section soft"><div class="wrap"><div class="kicker">Transport work gallery</div><h2>Heavy-load transport examples.</h2><p class="intro">Representative images of trailer configurations and cargo categories relevant to heavy logistics.</p><div class="gallery">
 <article class="gallery-card"><img src="https://dyimg77.exportersindia.com/product_images/bc-full/2026/3/15860001/flatbed-tr-1772710646_8608395_2762084.jpg" alt="Flatbed trailer transporting long steel rods and industrial materials" loading="lazy"><div><h3>Long steel &amp; rods</h3><p>Illustrative flatbed load category.</p></div></article>
@@ -22,4 +52,46 @@ nav{display:flex;align-items:center;gap:clamp(12px,2vw,25px);font-size:12px;font
 document.addEventListener('click',e=>{const a=e.target.closest('a,button,[role=button]');if(!a)return;if(navigator.vibrate)navigator.vibrate(12);if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches)tick()});
 document.getElementById('year')?.replaceChildren(String(new Date().getFullYear()));
 })();
-</script></body></html>
+</script>
+<div class="glass-assist" id="azadAssistant">
+  <section class="glass-assist-panel" aria-label="Ask Azad business assistant">
+    <div class="assist-head"><div><strong>Ask Azad</strong><small>AZAD TYRES AND TRANSPORT · Quick help</small></div><button class="assist-close" id="assistClose" aria-label="Close assistant">×</button></div>
+    <div class="assist-body"><p class="assist-welcome">Hello! Ask about our location, tyre support, trailer transport, cargo types, timings or contact details.</p>
+      <div class="assist-chips">
+        <button class="assist-chip" data-ask="Where is your location?">📍 Location</button>
+        <button class="assist-chip" data-ask="What tyre services do you provide?">Tyre services</button>
+        <button class="assist-chip" data-ask="What cargo can you transport?">Transport cargo</button>
+        <button class="assist-chip" data-ask="What are your business hours?">Opening hours</button>
+        <button class="assist-chip" data-ask="How can I contact you?">Contact</button>
+      </div>
+      <div class="assist-chat" id="assistChat" aria-live="polite"><div class="assist-msg bot">How can I help you today?</div></div>
+    </div>
+    <form class="assist-form" id="assistForm"><input id="assistInput" autocomplete="off" placeholder="Type your question…" aria-label="Type your question"><button type="submit" aria-label="Send question">➤</button></form>
+    <div class="assist-note">Instant FAQ assistant · Not a live AI agent</div>
+  </section>
+  <button class="glass-assist-launch" id="assistLaunch"><span class="assist-orb">✦</span><span>Ask Azad</span></button>
+</div>
+<script>
+(()=> {
+ const root=document.getElementById('azadAssistant');if(!root)return;
+ const panel=root.querySelector('.glass-assist-panel'),chat=root.querySelector('#assistChat'),input=root.querySelector('#assistInput');
+ const answers=[
+  {keys:['location','address','where','map','direction','kurekuppa','ballari'],html:'<b>Our location</b><br>AZAD TYRES AND TRANSPORT<br>Kurekuppa, Ballari, Karnataka 583123, India.<br><a href="https://maps.app.goo.gl/rpo5NdvUSDkfiBhT7" target="_blank" rel="noopener">Open our exact Google Maps pin ↗</a>'},
+  {keys:['tyre','tire','puncture','truck tyre','commercial vehicle'],html:'<b>Tyre services</b><br>We provide commercial-vehicle tyre and puncture-related support for trucks and heavy vehicles. For current service availability, please call or WhatsApp us.<br><a href="tyre-services.html">View tyre services ↗</a>'},
+  {keys:['transport','trailer','cargo','load','freight','move'],html:'<b>Heavy trailer transportation</b><br>We discuss heavy and long-load transport requirements. Share cargo type, dimensions, approximate weight, pickup and destination so feasibility can be checked.<br><a href="transport-services.html">View transport details ↗</a>'},
+  {keys:['rod','steel','long material'],html:'We can discuss transportation enquiries for long steel rods and sections. Final trailer suitability depends on load dimensions, weight and route.'},
+  {keys:['machinery','machine','industrial equipment','plant'],html:'We can discuss heavy trailer movement for industrial machinery and plant components, subject to load and route assessment.'},
+  {keys:['wind','turbine','blade','oversized','over dimensional','odc'],html:'We can discuss oversized project cargo enquiries, including wind-turbine components. Feasibility, permits and route requirements must be checked before confirmation.'},
+  {keys:['time','timing','hours','open','opening','closed','24'],html:'Our Google Business Profile lists the business as open 24 hours. Please call ahead to confirm the availability of the specific tyre or transport service you need.'},
+  {keys:['phone','call','contact','number','whatsapp','email'],html:'<b>Contact us</b><br>Call: <a href="tel:+918762727704">+91 87627 27704</a><br>Alternate: <a href="tel:+919980776787">+91 99807 76787</a> · <a href="tel:+918277784082">+91 82777 84082</a><br>Email: <a href="mailto:azad.tyres.and.transport@gmail.com">azad.tyres.and.transport@gmail.com</a><br><a href="https://wa.me/918762727704" target="_blank" rel="noopener">WhatsApp us ↗</a>'},
+  {keys:['since','history','established','2004','family','owner','partner'],html:'AZAD TYRES AND TRANSPORT has family-business roots dating back to 2004. Read more about our journey on the <a href="our-history.html">Our Family page ↗</a>.'}
+ ];
+ function add(text,kind,html){const d=document.createElement('div');d.className='assist-msg '+kind;if(html)d.innerHTML=text;else d.textContent=text;chat.appendChild(d);chat.scrollTop=chat.scrollHeight;}
+ function answer(q){const s=q.toLowerCase();const found=answers.find(a=>a.keys.some(k=>s.includes(k)));add(q,'user');if(found)add(found.html,'bot',true);else add('I can help with location, tyre and puncture support, trailer transport, cargo types, business hours and contact details. Please try one of those topics or call us directly at +91 87627 27704.','bot');}
+ root.querySelector('#assistLaunch').addEventListener('click',()=>{root.classList.add('is-open');root.querySelector('#assistLaunch').style.display='none';input.focus();});
+ root.querySelector('#assistClose').addEventListener('click',()=>{root.classList.remove('is-open');root.querySelector('#assistLaunch').style.display='flex';});
+ root.querySelectorAll('[data-ask]').forEach(b=>b.addEventListener('click',()=>answer(b.dataset.ask)));
+ root.querySelector('#assistForm').addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim();if(!q)return;answer(q);input.value='';});
+})();
+</script>
+</body></html>
