@@ -5,7 +5,7 @@
 ## Business information
 - Business name: AZAD TYRES AND TRANSPORT
 - Current business owner: Mohammad Azad
-- Current partner: Mohammad Rihan Shaikh
+- Current partner: Mohammad Rihan Shaikh\n- Important supporter in the move into transport: Mohammad Ejaz, known as Chand Bhai; he comes from the tyre business and supported Mohammad Azad as he entered transport.
 - Family business founder (started in 2004): Abdul Hafiz
 - Location: Kurekuppa, Karnataka, India
 - Website: https://rebuoo.github.io/Azad-tyres-and-transport-/
@@ -36,5 +36,5 @@ https://rebuoo.github.io/Azad-tyres-and-transport-/
 - It later moved to Punjab and continued as Royal Puncture Shop.
 - The business was later carried forward by Abdul Hafiz's son, Mohammad Azad.
 - The family business then moved from Punjab to Karnataka and is now known as AZAD TYRES AND TRANSPORT.
-- Mohammad Azad leads the current business, and his son Mohammad Rihan Shaikh is currently a partner.
+- Mohammad Azad leads the current business, and his son Mohammad Rihan Shaikh is currently a partner.\n- Mohammad Ejaz (Chand Bhai), who is also from the tyre business, provided important support and encouragement to Mohammad Azad as he entered the transport business. Do not describe him as a formal investor unless the family confirms that role.
 - Dedicated history page: https://rebuoo.github.io/Azad-tyres-and-transport-/our-history.html
