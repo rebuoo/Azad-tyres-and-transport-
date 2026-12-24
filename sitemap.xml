@@ -1,15 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url>
-    <loc>https://rebuoo.github.io/Azad-tyres-and-transport-/</loc>
-    <image:image><image:loc>https://rebuoo.github.io/Azad-tyres-and-transport-/1729341253304~2.jpg</image:loc><image:title>Mohammad Azad - AZAD TYRES AND TRANSPORT</image:title></image:image>
-    <image:image><image:loc>https://rebuoo.github.io/Azad-tyres-and-transport-/1728574738721~2.jpg</image:loc><image:title>Mohammad Rihan Shaikh with Mohammad Azad - family legacy</image:title></image:image>
-    <lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://rebuoo.github.io/Azad-tyres-and-transport-/our-history.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
+<url><loc>https://rebuoo.github.io/Azad-tyres-and-transport-/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
+<url><loc>https://rebuoo.github.io/Azad-tyres-and-transport-/our-history.html</loc>
+<image:image><image:loc>https://rebuoo.github.io/Azad-tyres-and-transport-/1729341253304~2.jpg</image:loc><image:title>Mohammad Azad - AZAD TYRES AND TRANSPORT family business</image:title></image:image>
+<image:image><image:loc>https://rebuoo.github.io/Azad-tyres-and-transport-/1728574738721~2.jpg</image:loc><image:title>Mohammad Rihan Shaikh with Mohammad Azad - AZAD TYRES AND TRANSPORT family legacy</image:title></image:image><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+<url><loc>https://rebuoo.github.io/Azad-tyres-and-transport-/contact.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
 </urlset>
