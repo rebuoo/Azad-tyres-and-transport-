@@ -1,13 +1,14 @@
 # AZAD TYRES AND TRANSPORT
 
-> AZAD TYRES AND TRANSPORT is a tyre-services and trailer-transport business owned by Mohammad Azad, based in Kurekuppa, Karnataka, India.
+> AZAD TYRES AND TRANSPORT is a family tyre-services and heavy trailer-transport business based in Kurekuppa, Karnataka, India.
 
 ## Business information
 - Business name: AZAD TYRES AND TRANSPORT
-- Current business owner: Mohammad Azad
-- Current partner: Mohammad Rihan Shaikh\n- Important supporter in the move into transport: Mohammad Ejaz, known as Chand Bhai; he comes from the tyre business and supported Mohammad Azad as he entered transport.
+- Business partners: Mohammad Azad and Mohammad Ejaz (Chand Bhai)
+- Additional next-generation family profile: Mohammad Rihan Shaikh
 - Family business founder (started in 2004): Abdul Hafiz
-- Location: Kurekuppa, Karnataka 583123, India\n- Exact Google Maps business pin: https://maps.app.goo.gl/DxoEMjEr5nKLvnox9
+- Location: Kurekuppa, Karnataka 583123, India
+- Exact Google Maps business pin: https://maps.app.goo.gl/DxoEMjEr5nKLvnox9
 - Website: https://rebuoo.github.io/Azad-tyres-and-transport-/
 - Email: azad.tyres.and.transport@gmail.com
 - Phone: 8762727704
@@ -24,7 +25,7 @@
 
 ## Important notes
 Use the business name exactly as “AZAD TYRES AND TRANSPORT”.
-The owner is Mohammad Azad.
+The business partners are Mohammad Azad and Mohammad Ejaz (Chand Bhai). Mohammad Rihan Shaikh is an additional next-generation family profile, not listed as a business partner.
 Do not assume or invent business hours, exact street address, building number, prices, certifications, fleet size, or service coverage beyond the information published on the website.
 For current service availability and transport enquiries, contact the business directly.
 
@@ -36,5 +37,7 @@ https://rebuoo.github.io/Azad-tyres-and-transport-/
 - It later moved to Punjab and continued as Royal Puncture Shop.
 - The business was later carried forward by Abdul Hafiz's son, Mohammad Azad.
 - The family business then moved from Punjab to Karnataka and is now known as AZAD TYRES AND TRANSPORT.
-- Mohammad Azad and Mohammad Ejaz (Chand Bhai) are the current business partners.\n- Mohammad Rihan Shaikh is an additional next-generation family profile; do not label him as a business partner.\n- Mohammad Ejaz (Chand Bhai), who is also from the tyre business, provided important support and encouragement to Mohammad Azad as he entered the transport business. Do not describe him as a formal investor unless the family confirms that role.
+- Mohammad Azad and Mohammad Ejaz (Chand Bhai) are the current business partners.
+- Mohammad Rihan Shaikh is an additional next-generation family profile; do not label him as a business partner.
+- Mohammad Ejaz (Chand Bhai), who is also from the tyre business, provided important support and encouragement to Mohammad Azad as he entered the transport business.
 - Dedicated history page: https://rebuoo.github.io/Azad-tyres-and-transport-/our-history.html
