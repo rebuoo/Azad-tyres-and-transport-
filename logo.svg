@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900" role="img" aria-labelledby="title desc">
+<title id="title">AZAD Tyres and Transport</title><desc id="desc">Navy and gold tyre emblem with a red truck and AZAD lettering.</desc>
+<defs><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#f4d98a"/><stop offset="1" stop-color="#b47b24"/></linearGradient><linearGradient id="red" x2="0" y2="1"><stop stop-color="#f05a50"/><stop offset="1" stop-color="#8e171e"/></linearGradient></defs>
+<rect width="800" height="900" fill="#fff"/>
+<path d="M115 180 Q400 -8 685 180 L650 230 Q400 75 150 230Z" fill="#102344" stroke="url(#gold)" stroke-width="10"/>
+<text x="400" y="150" text-anchor="middle" fill="#f2d58b" font-family="Arial,sans-serif" font-size="42" font-weight="900" letter-spacing="2">ALL INDIA SERVICES</text>
+<circle cx="400" cy="455" r="292" fill="#132844" stroke="url(#gold)" stroke-width="14"/>
+<circle cx="400" cy="455" r="255" fill="#253b55" stroke="#8b9aaa" stroke-width="18" stroke-dasharray="16 13"/>
+<circle cx="400" cy="455" r="215" fill="#f2c76c" stroke="#e2b75d" stroke-width="10"/>
+<path d="M195 570 L605 570 L670 680 L130 680Z" fill="#24384b"/><path d="M400 570 V690" stroke="#e4b849" stroke-width="10" stroke-dasharray="22 15"/>
+<path d="M295 330 L295 282 Q295 260 310 260 Q325 260 325 285 L325 330 M475 330 L475 285 Q475 260 490 260 Q505 260 505 285 L505 330" fill="#b8c6d1" stroke="#17263c" stroke-width="9"/>
+<rect x="285" y="325" width="230" height="245" rx="35" fill="url(#red)" stroke="#17263c" stroke-width="12"/>
+<rect x="310" y="360" width="180" height="72" rx="12" fill="#a8c3d3" stroke="#17263c" stroke-width="9"/>
+<rect x="330" y="445" width="140" height="105" rx="8" fill="#9eabb5" stroke="#17263c" stroke-width="10"/>
+<path d="M350 455 V540 M375 455 V540 M400 455 V540 M425 455 V540 M450 455 V540" stroke="#34465a" stroke-width="9"/>
+<rect x="260" y="550" width="280" height="45" rx="10" fill="#c7d0d6" stroke="#17263c" stroke-width="10"/>
+<circle cx="315" cy="590" r="23" fill="#111d2c"/><circle cx="485" cy="590" r="23" fill="#111d2c"/>
+<g fill="url(#gold)"><path d="M400 220 l12 28 30 3-23 19 7 30-26-16-26 16 7-30-23-19 30-3z"/><path d="M290 245 l9 20 22 2-17 14 5 22-19-12-19 12 5-22-17-14 22-2z"/><path d="M510 245 l9 20 22 2-17 14 5 22-19-12-19 12 5-22-17-14 22-2z"/></g>
+<path d="M95 710 Q400 640 705 710 L670 790 Q400 730 130 790Z" fill="#102344" stroke="url(#gold)" stroke-width="12"/>
+<text x="400" y="765" text-anchor="middle" fill="#fff" font-family="Arial,sans-serif" font-size="38" font-weight="900">TYRES &amp; TRANSPORT</text>
+<text x="400" y="850" text-anchor="middle" fill="#b47b24" font-family="Arial,sans-serif" font-size="32" font-weight="900" letter-spacing="3">TRUST • SPEED • SAFETY</text>
+<text x="400" y="700" text-anchor="middle" fill="#d62832" stroke="#e6bd62" stroke-width="4" paint-order="stroke" font-family="Arial,sans-serif" font-size="118" font-weight="1000" letter-spacing="4">AZAD</text>
+</svg>
