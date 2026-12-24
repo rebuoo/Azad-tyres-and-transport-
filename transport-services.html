@@ -38,6 +38,33 @@ nav{display:flex;align-items:center;gap:clamp(12px,2vw,25px);font-size:12px;font
 .assist-note{font-size:10px;color:#74808b;text-align:center;padding:0 12px 10px}
 @media(max-width:680px){.glass-assist{right:12px;bottom:12px}.glass-assist-panel{height:min(500px,68vh)}.hero .wrap{border-radius:20px}}
 @media(prefers-reduced-motion:no-preference){.glass-assist-launch{animation:assistFloat 4s ease-in-out infinite}@keyframes assistFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}}
+
+/* Refined glass system — soft premium finish */
+:root{--glass-shadow:0 16px 48px rgba(16,29,43,.085)}
+body{background:radial-gradient(ellipse at 8% 0%,rgba(201,154,75,.075),transparent 34%),linear-gradient(180deg,#f8fafc 0%,#f2f5f8 100%)}
+.site-header{background:rgba(249,251,253,.76)!important;box-shadow:0 8px 32px rgba(16,29,43,.055)!important}
+.brand img{filter:drop-shadow(0 5px 10px rgba(16,29,43,.12))}
+.hero{isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 12% 15%,rgba(201,154,75,.19),transparent 28%),linear-gradient(90deg,rgba(7,18,29,.25),transparent 70%)}
+.hero .wrap{border:1px solid rgba(255,255,255,.3);background:linear-gradient(135deg,rgba(255,255,255,.17),rgba(255,255,255,.055));box-shadow:0 28px 80px rgba(0,0,0,.19),inset 0 1px 0 rgba(255,255,255,.18)}
+.card,.contact-card,.gallery-card,.faq article{box-shadow:0 12px 36px rgba(16,29,43,.065)!important;transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease}
+.card:hover,.contact-card:hover,.gallery-card:hover,.faq article:hover{transform:translateY(-5px);box-shadow:0 20px 48px rgba(16,29,43,.11)!important;border-color:rgba(201,154,75,.35)!important}
+.card h3,.contact-card h3,.gallery-card h3{letter-spacing:-.35px}
+.btn{box-shadow:0 5px 16px rgba(16,29,43,.08);transition:transform .22s ease,box-shadow .22s ease,filter .22s ease}
+.btn.primary{box-shadow:0 8px 22px rgba(201,154,75,.22)}
+.btn:hover{filter:brightness(1.035);box-shadow:0 12px 26px rgba(16,29,43,.15)}
+.section.soft{background:linear-gradient(135deg,rgba(231,237,243,.72),rgba(247,249,251,.88))}
+.trust-strip{background:linear-gradient(110deg,#101d2b,#1c3043 65%,#263d51)}
+.glass-assist-launch{box-shadow:0 14px 38px rgba(7,18,29,.28),inset 0 1px 0 rgba(255,255,255,.22);border-color:rgba(255,255,255,.38)}
+.glass-assist-panel{background:rgba(247,250,253,.91);border-color:rgba(255,255,255,.95);box-shadow:0 28px 90px rgba(7,18,29,.3),inset 0 1px 0 #fff}
+.assist-head{background:linear-gradient(125deg,#0e1b29,#263e53)}
+.assist-chip{transition:background .2s ease,transform .2s ease,border-color .2s ease}
+.assist-chip:hover{background:#fff;border-color:rgba(201,154,75,.65);transform:translateY(-1px)}
+.assist-msg.bot{box-shadow:0 4px 14px rgba(16,29,43,.045)}
+.assist-form input:focus{border-color:rgba(201,154,75,.8);box-shadow:0 0 0 3px rgba(201,154,75,.13)}
+@media(max-width:680px){.site-header{position:sticky!important}.header-inner{padding-top:10px}.hero .wrap{padding:22px 19px}.section{padding-top:54px;padding-bottom:54px}.glass-assist{right:13px;bottom:13px}}
+@media(prefers-reduced-motion:reduce){.card,.contact-card,.gallery-card,.faq article,.assist-chip{transition:none!important}}
+
 </style></head><body><header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="AZAD TYRES AND TRANSPORT home"><img src="1798040331610.png" alt="AZAD TYRES AND TRANSPORT logo"><span class="brand-lockup"><span class="brand-main"><strong>AZAD</strong><b>TYRES</b></span><span class="brand-sub"><i>&amp;</i> TRANSPORT</span><small>TYRE SERVICES · HEAVY TRAILER LOGISTICS</small></span></a><nav aria-label="Main navigation"><a href="tyre-services.html" >Tyre Services</a><a href="transport-services.html" aria-current="page">Transport</a><a href="our-history.html" >Our Family</a><a href="contact.html" >Contact</a></nav></div></header><main><section class="hero"><div class="wrap"><div class="eyebrow">SERVICE 02 · HEAVY TRAILER LOGISTICS</div><h1>Moving the loads<br><em>that need more.</em></h1><p>Heavy trailer transportation enquiries for long materials, industrial machinery and oversized project cargo. Every movement is discussed against load details, route and feasibility.</p><div class="actions"><a class="btn primary" href="contact.html">REQUEST A TRANSPORT QUOTE ↗</a><a class="btn" href="https://maps.app.goo.gl/rpo5NdvUSDkfiBhT7" target="_blank" rel="noopener">BUSINESS LOCATION ↗</a></div></div></section>
 <section class="section"><div class="wrap"><div class="kicker">Cargo categories</div><h2>Transport requirements we can discuss.</h2><p class="intro">Share the cargo description, approximate dimensions and weight, pickup location, destination and preferred movement date. Route and load suitability must be checked before confirmation.</p><div class="cards"><article class="card"><div class="num">01 / LONG MATERIAL</div><h3>Long steel rods &amp; sections</h3><p>Enquiries for long-length steel, rods and industrial construction materials requiring suitable trailer arrangements.</p></article><article class="card"><div class="num">02 / INDUSTRIAL EQUIPMENT</div><h3>Machinery &amp; plant components</h3><p>Movement discussions for large machinery and industrial equipment, depending on dimensions, weight and route constraints.</p></article><article class="card"><div class="num">03 / OVERSIZED CARGO</div><h3>Wind-energy components</h3><p>Enquiries for large wind-turbine components, including blades and other oversized project cargo, subject to feasibility.</p></article><article class="card"><div class="num">04 / SPECIAL LOADS</div><h3>Specialised project cargo</h3><p>Share drawings, photos, dimensions, loading needs and delivery points so the requirement can be assessed.</p></article></div></div></section>
 <section class="section soft"><div class="wrap"><div class="kicker">Transport work gallery</div><h2>Heavy-load transport examples.</h2><p class="intro">Representative images of trailer configurations and cargo categories relevant to heavy logistics.</p><div class="gallery">
